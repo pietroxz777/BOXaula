@@ -1,0 +1,136 @@
+h1 {
+    color:blue;
+}
+
+#paragrafoBicicletas {
+    color:brown;
+}
+
+h2 {
+    color:rgb(255, 8, 181);
+}
+
+#paragrafoCarros {
+    color:rgb(68, 43, 161);
+}
+
+.titulo-site {
+    color:rgb(142, 15, 216);
+    font-size: 50px;
+}
+
+
+.box {
+    position: relative;
+    width: 350px; /*largura */
+    height: 170px; /*altura*/
+    background-color: rgb(21, 148, 187);
+    border: 5px solid red; /*borda preta*/
+    margin: 0px; /* adicionar espaço externo*/
+    padding-right: 0px;
+    top: 60px;
+    left: 300px;
+}
+
+
+
+.box2 {
+    position: relative;
+    width: 200px; /*largura */
+    height: 200px; /*altura*/
+    background-color: rgb(7, 187, 31);
+    border: 5px solid rgb(0, 255, 234); /*borda preta*/
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 100px;
+    padding: 40px;
+    /*padding-left: 30px;-- aumentar pra onde ficar o texto*/
+
+}
+
+
+
+.box3 {
+    width: 178px; /*largura */
+    height: 148px; /*altura*/
+    background-color: rgb(253, 0, 177);
+    border: 5px solid rgb(156, 44, 106); /*borda preta*/
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 100px;
+    
+    padding-left: 0px;
+
+}
+
+.box4 {
+    width: 200px; /*largura */
+    height: 300px; /*altura*/
+    background-color: rgb(78, 107, 240);
+    border: 5px solid rgb(208, 255, 0); /*borda preta*/
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+    padding: 90px;
+    /*padding-left: 30px;-- aumentar pra onde ficar o texto*/
+
+}
+
+.box5 {
+    width: 20px; /*largura */
+    height: 300px; /*altura*/
+    background-color: rgb(255, 137, 2);
+    border: 5px solid rgb(0, 255, 234); /*borda preta*/
+    margin-top: 15px;
+    margin-left: 30px;
+    margin-bottom: 150px;
+    padding: 100px;
+    /*padding-left: 30px;-- aumentar pra onde ficar o texto*/
+
+}
+
+.box img {
+    width: 350px; /*largura */
+    height: 170px; /*altura*/
+
+
+}
+
+.block {
+    display: block;
+    background: rgb(0, 238, 255);
+    padding: 100px;
+    margin-bottom: 100px
+}
+
+/*ocupa so o espaço do conteudo */
+.inline {
+    display: inline;
+    background: red;
+    padding: 5px;
+}
+
+/* se comporta como inline, mais aceita width e height */
+.inline-block {
+    display: inline-block;
+    width: 200px;
+    height: 50px;
+    background: lightcoral;
+}
+
+/*flex permite criar layouts flexiveis e responsivos*/
+
+.flex {
+    display: flex;
+}
+
+
+.absolute {
+    position: absolute;
+    background: red;
+    width: 150px;
+    height: 259px;
+    top: 2px;
+    right: 20px;
+}
+
